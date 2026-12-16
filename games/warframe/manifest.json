@@ -1,5 +1,6 @@
 {
-  "version": "u45-v11",
-  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v11/warframe_ar_thai_u45_100pct_v11.zip",
-  "sha256": "74f669c5e8336ad51178aa3f0551004febc6b422ca7064b42316bb1cfc403855"
+  "version": "u45-v12",
+  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v12/warframe_ar_thai_u45_100pct_v12.zip",
+  "sha256": "07d5488ad4f4804d5d9011182a5e857e90eef75bf5d4fdfa066b96f0f9b06df9",
+  "changelogAr": "توافق كامل مع تحديث Hotfix بتاريخ 16 ديسمبر 2026 + ترجمة 28 نصاً جديداً ومعدّلاً."
 }
