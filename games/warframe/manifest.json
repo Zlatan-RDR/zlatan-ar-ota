@@ -1,6 +1,6 @@
 {
-  "version": "u45-v13",
-  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v13/warframe_ar_thai_u45_100pct_v13.zip",
-  "sha256": "c5ce005ca8453698a448d49a3789d80434f3618006ce1db23a3f9182e4831cbd",
-  "changelogAr": "تحديث رسالة الترحيب وإضافة توقيع فريق مجد للتعريب | Majd Arabization."
+  "version": "u45-v14",
+  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v14/warframe_ar_thai_u45_100pct_v14.zip",
+  "sha256": "64d49d693f1af8b21c2d5d4370595e3a940d51ac895399a2c1d3fad9948409d4",
+  "changelogAr": "توافق كامل مع تحديث Hotfix بتاريخ 17 ديسمبر 2026 + ترجمة نصوص دعم لوحة المفاتيح والفأرة وتعديلات الأركين الجديد."
 }
