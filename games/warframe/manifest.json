@@ -1,6 +1,6 @@
 {
-  "version": "u45-v14",
-  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v14/warframe_ar_thai_u45_100pct_v14.zip",
-  "sha256": "64d49d693f1af8b21c2d5d4370595e3a940d51ac895399a2c1d3fad9948409d4",
-  "changelogAr": "توافق كامل مع تحديث Hotfix بتاريخ 17 ديسمبر 2026 + ترجمة نصوص دعم لوحة المفاتيح والفأرة وتعديلات الأركين الجديد."
+  "version": "u45-v15",
+  "patch_url": "https://github.com/Zlatan-RDR/zlatan-ar-ota/releases/download/warframe-v15/warframe_ar_thai_u45_100pct_v15.zip",
+  "sha256": "1a49fa98d7c69a45fd544277fae89540c5a4adb565b4f0c68b6643f42bc70f8f",
+  "changelogAr": "توافق كامل مع تحديث Hotfix 2026-12-27 (Update 45: Tau) مع تعريب النصوص المحدثة وضبط بصمة الكاش الرسمية."
 }
